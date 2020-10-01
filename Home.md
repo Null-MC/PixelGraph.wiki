@@ -1,7 +1,7 @@
 Welcome to the MC-PBR-Pipeline wiki!
 
 Usage
- - [Command Line](?)
+ - [[Command Line]]
 
 Features
  - File Loading
