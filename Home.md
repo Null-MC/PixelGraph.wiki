@@ -2,7 +2,7 @@ Welcome to the MC-PBR-Pipeline wiki!
 
 ### Usage
  - [[Command Line]]
-    + [Publish](#Publishing)
+    + [Publish](Publishing)
 
 ### Features
  - [[File Loading]]
