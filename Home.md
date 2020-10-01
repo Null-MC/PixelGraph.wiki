@@ -4,9 +4,9 @@ Welcome to the MC-PBR-Pipeline wiki!
  - [[Command Line]]
 
 ### Features
- - File Loading
-    + [[Global Structure]]
-    + [[Local Structure]]
+ - [[File Loading]]
+    + [Global Structure](File Loading#Global Structure)
+    + [Local Structure](File Loading#Local Structure)
  - Profiles
     + Resizing
     + Specular Mapping
