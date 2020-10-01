@@ -5,8 +5,8 @@ Welcome to the MC-PBR-Pipeline wiki!
 
 ### Features
  - [[File Loading]]
-    + [Global Structure](File Loading#Global Structure)
-    + [Local Structure](File Loading#Local Structure)
+    + [Global Structure](File_Loading#Global_Structure)
+    + [Local Structure](File_Loading#Local_Structure)
  - Profiles
     + Resizing
     + Specular Mapping
