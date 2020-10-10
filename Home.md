@@ -2,6 +2,7 @@ Welcome to the MC-PBR-Pipeline wiki!
 
 ### Usage
  - [[Command Line]]
+    + [Import](Importing)
     + [Publish](Publishing)
 
 ### Features
