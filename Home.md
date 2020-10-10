@@ -11,10 +11,14 @@ Welcome to the MC-PBR-Pipeline wiki!
     + [Local Structure](File-Loading#Local-Structure)
  - Profiles
     + Resizing
-    + Specular Mapping
-    + non-PBR
- - PBR JSON
+    + Encoding
+ - PBR Properties
     + Albedo
     + Height
     + Normal
     + Specular
+    + Smooth/Rough
+    + Porosity
+    + SSS
+    + Occlusion
+    + Emissive
