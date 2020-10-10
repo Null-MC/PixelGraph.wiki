@@ -1,3 +1,23 @@
+**Channels**
+- `albedo-r`: The red value of the albedo color.
+- `albedo-g`: The green value of the albedo color.
+- `albedo-b`: The blue value of the albedo color.
+- `albedo-a`: The alpha value of the albedo color.
+- `height`: The height value; for generated normal and/or POM.
+- `normal-x`: The X value of the normal vector.
+- `normal-y`: The Y value of the normal vector.
+- `normal-z`: The Z value of the normal vector.
+- `occlusion`: The level of ambient occlusion.
+- `smooth`: The level of smoothness.
+- `smooth2`: The level of perceptual smoothness.
+- `rough`: The level of roughness.
+- `metal`: The level of metalness.
+- `emissive`: The level of emissive lighting.
+- `porosity`: TODO
+- `sss`: TODO
+
+---
+
 **albedo.input.r** = `<channel>`  
 Specifies the material channel to read from the red color channel of the source #albedo texture.
 
