@@ -1,9 +1,10 @@
 ```
-MCPBRP publish -p <pack-file> -d <destination> [-zip]
+MCPBRP publish [options]
 ```
 
 Publishes a resource pack to the defined destination using the rules in the specified profile.
 
+**Options**
 - `-p | --pack`  
 The pack properties file describing the pack publishing configuration.
 
