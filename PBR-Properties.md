@@ -16,7 +16,7 @@ The maximum index of the numbered texture range. Requires 'range.min'
 ---
 
 **albedo.texture** = `<file>`  
-The relative filename to use for the albedo texture.
+The relative filename to use for the #albedo texture.
 
 **albedo.scale.r** = `value`  
 The amount of scaling to apply to the red channel of the final albedo texture.
@@ -33,10 +33,81 @@ The amount of scaling to apply to the alpha channel of the final albedo texture.
 ---
 
 **height.texture** = `<file>`  
-The relative filename to use for the height texture.
+The relative filename to use for the #height texture.
 
-**height.scale.r** = `value`  
+**height.scale** = `value`  
 The amount of scaling to apply to the height channel of the final texture. Scaling is inverted so lower values will grow to white.
 
-**height.scale.r** = `value`  
-Sets a constant value for the 'height' channel. 
+**height.value** = `value [0-255]`  
+Sets a constant value for the 'height' channel.
+
+---
+
+**normal.texture** = `<file>`  
+The relative filename to use for the #normal texture.
+
+**normal.strength** = `value`  
+The strength value to apply when generating normals from a height channel. Default value is 1.0
+
+**normal.value.x** = `value [0-255]`  
+Sets a constant value for the 'normal-X' channel.
+
+**normal.value.y** = `value [0-255]`  
+Sets a constant value for the 'normal-Y' channel.
+
+**normal.value.z** = `value [0-255]`  
+Sets a constant value for the 'normal-Z' channel.
+
+---
+
+**specular.texture** = `<file>`  
+The relative filename to use for the #specular texture.
+
+---
+
+**emissive.texture** = `<file>`  
+The relative filename to use for the #emissive texture.
+
+**emissive.scale** = `value`  
+The amount of scaling to apply to the emissive channel of the final texture.
+
+**emissive.value** = `value [0-255]`  
+Sets a constant value for the 'emissive' channel.
+
+---
+
+**occlusion.texture** = `<file>`  
+The relative filename to use for the #occlusion texture.
+
+**occlusion.value** = `value [0-255]`  
+Sets a constant value for the 'occlusion' channel.
+
+---
+
+**smooth.texture** = `<file>`  
+The relative filename to use for the #smooth texture.
+
+**smooth.scale** = `value`  
+The amount of scaling to apply to the smooth channel of the final texture.
+
+**smooth.value** = `value [0-255]`  
+Sets a constant value for the 'smooth' channel.
+
+---
+
+**rough.texture** = `<file>`  
+The relative filename to use for the #rough texture.
+
+**rough.scale** = `value`  
+The amount of scaling to apply to the rough channel of the final texture.
+
+**rough.value** = `value [0-255]`  
+Sets a constant value for the 'rough' channel.
+
+---
+
+**metal.texture** = `<file>`  
+The relative filename to use for the #metal texture.
+
+**metal.value** = `value [0-255]`  
+Sets a constant value for the 'metal' channel.
