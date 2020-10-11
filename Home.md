@@ -18,6 +18,7 @@ Welcome to the MC-PBR-Pipeline wiki!
     + [Specular](wiki/PBR-Properties#Specular)
     + [Smooth](wiki/PBR-Properties#Smooth)
     + [Rough](wiki/PBR-Properties#Rough)
+    + [Metal](wiki/PBR-Properties#Metal)
     + [Occlusion](wiki/PBR-Properties#Occlusion)
     + [Emissive](wiki/PBR-Properties#Emissive)
     + [Porosity](wiki/PBR-Properties#Porosity)
