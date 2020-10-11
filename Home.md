@@ -1,6 +1,6 @@
 Welcome to the MC-PBR-Pipeline wiki!
 
-### [[Installation]]
+### Installation
  - [Manual](Installation#Manual)
  - [Chocolatey](Installation#Chocolatey)
  - [Docker](Installation#Docker)
