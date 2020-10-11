@@ -12,12 +12,13 @@ Welcome to the MC-PBR-Pipeline wiki!
  - [[Pack Properties]]
     + [[Encoding]]
  - [[PBR Properties]]
-    + Albedo
-    + Height
-    + Normal
-    + Specular
-    + Smooth/Rough
-    + Porosity
-    + SSS
-    + Occlusion
-    + Emissive
+    + [Albedo](wiki/PBR-Properties#Albedo)
+    + [Height](wiki/PBR-Properties#Height)
+    + [Normal](wiki/PBR-Properties#Normal)
+    + [Specular](wiki/PBR-Properties#Specular)
+    + [Smooth](wiki/PBR-Properties#Smooth)
+    + [Rough](wiki/PBR-Properties#Rough)
+    + [Occlusion](wiki/PBR-Properties#Occlusion)
+    + [Emissive](wiki/PBR-Properties#Emissive)
+    + [Porosity](wiki/PBR-Properties#Porosity)
+    + [SSS](wiki/PBR-Properties#SSS)
