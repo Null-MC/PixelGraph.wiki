@@ -63,25 +63,6 @@ Sets a constant value for the 'normal-Z' channel.
 **specular.texture** = `<file>`  
 The relative filename to use for the #specular texture.
 
-## Emissive
-
-**emissive.texture** = `<file>`  
-The relative filename to use for the #emissive texture.
-
-**emissive.scale** = `value`  
-The amount of scaling to apply to the emissive channel of the final texture.
-
-**emissive.value** = `value [0-255]`  
-Sets a constant value for the 'emissive' channel.
-
-## Occlusion
-
-**occlusion.texture** = `<file>`  
-The relative filename to use for the #occlusion texture.
-
-**occlusion.value** = `value [0-255]`  
-Sets a constant value for the 'occlusion' channel.
-
 ## Smooth
 
 **smooth.texture** = `<file>`  
@@ -111,3 +92,30 @@ The relative filename to use for the #metal texture.
 
 **metal.value** = `value [0-255]`  
 Sets a constant value for the 'metal' channel.
+
+## Occlusion
+
+**occlusion.texture** = `<file>`  
+The relative filename to use for the #occlusion texture.
+
+**occlusion.value** = `value [0-255]`  
+Sets a constant value for the 'occlusion' channel.
+
+## Emissive
+
+**emissive.texture** = `<file>`  
+The relative filename to use for the #emissive texture.
+
+**emissive.scale** = `value`  
+The amount of scaling to apply to the emissive channel of the final texture.
+
+**emissive.value** = `value [0-255]`  
+Sets a constant value for the 'emissive' channel.
+
+## Porosity
+
+TODO
+
+## SSS
+
+TODO
