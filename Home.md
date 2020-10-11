@@ -9,8 +9,7 @@ Welcome to the MC-PBR-Pipeline wiki!
  - [[File Loading]]
     + [Global Structure](File-Loading#Global-Structure)
     + [Local Structure](File-Loading#Local-Structure)
- - Profiles
-    + Resizing
+ - Pack Properties
     + [[Encoding]]
  - PBR Properties
     + Albedo
