@@ -11,7 +11,7 @@ Welcome to the MC-PBR-Pipeline wiki!
     + [Local Structure](File-Loading#Local-Structure)
  - Profiles
     + Resizing
-    + Encoding
+    + [[Encoding]]
  - PBR Properties
     + Albedo
     + Height
