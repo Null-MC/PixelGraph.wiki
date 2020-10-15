@@ -1,5 +1,5 @@
 ## Manual
-Download the latest release. For best results, add to your system PATH variable.
+Download the latest [release](https://github.com/null511/MC-PBR-Pipeline/releases). For best results, add to your system PATH variable.
 
 ## Chocolatey
 TODO
