@@ -1,19 +1,21 @@
 ## General
 
+PBR property files are used to describe one or more published textures, and are applied _after_ the Pack properties. For numbered-range textures (ie: Optifine CTM), a single PBR properties file can be defined using the `range.min` and `range.max` values.
+
 **wrap** = `true` | `false`  
-Determines how texture coordinates are wrapped when applying image filters.
+Determines how texture coordinates are wrapped when applying image filters. The default value is `true`.
 
 **input.format** = `<type>`  
 Specifies the encoding format to use for reading source textures. See [[Formats]] for more information.
 
 **resize.enabled** = `true` | `false`  
-Specifies whether the current texture can be automatically resized on publish.
+Specifies whether the current texture can be automatically resized on publish. The default value is `true`.
 
 **range.min** = `<number>`  
-The minimum index of the numbered texture range. Requires 'range.max'
+The minimum index of the numbered texture range. Requires 'range.max' to also be set.
 
 **range.max** = `<number>`  
-The maximum index of the numbered texture range. Requires 'range.min'
+The maximum index of the numbered texture range. Requires 'range.min' to also be set.
 
 ## Material
 - [Albedo](PBR-Properties,-Albedo)
