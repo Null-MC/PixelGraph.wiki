@@ -2,7 +2,7 @@
 MCPBRP publish [options]
 ```
 
-Publishes a resource pack to the defined destination using the rules in the specified profile.
+Publishes a resource pack to the defined destination using the rules in the specified profile. By default, up-to-date files will be skipped to make publishing as fast as possible; this behavior can be disabled by providing the `clean` option to first remove all content from the target directory.  If `zip` is set, then a new archive file will be created regardless of existing content.
 
 **Options**
 - `-p | --pack`  
@@ -16,3 +16,6 @@ Writes published content to a compressed ZIP archive rather than directory.
 
 - `-c | --clean`  
 Removes all content from the destination directory before publishing.
+
+- `--property`  
+Allows a pack property to be dynamically set; may be used multiple times.
