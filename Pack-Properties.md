@@ -1,28 +1,28 @@
+## MCMeta
+These properties define how to generate the resource packs root `pack.mcmeta` file.
+
 **pack.format** = `int [1-5]`  
-TODO
+The required version of the resource pack.
 
 **pack.description** = `text`  
-TODO
+The optional description of the resource pack displayed to the end-user.
 
 **pack.tags** = `text`  
-TODO
+An optional tag line to append to the description.
 
----
+## General
 
-**input.format** = `?`  
-TODO
+**output.format** = `<type>`  
+Specifies a common encoding format to use for writing output textures; see [PBR Formats](PBR-Formats) for more information.
 
-**output.format** = `?`  
-TODO
+**output.encoding** = `<type>`  
+The image encoding to use when writing output textures; see [Image Encoding](Image-Formats) for supported values. The default value is `png`.
 
-**output.encoding** = `?`  
-TODO
-
-**texture.size** = `int`  
-TODO
+**texture.size** = `<value>`  
+Resizes all output textures by width to the specified value, maintaining aspect-ratio for animated frames. Currently applied to all textures but will be separated by block/entity/etc in next release.
 
 **texture.scale** = `value`  
-TODO
+Resizes all output textures by width to the specified percentage, maintaining aspect-ratio for animated frames. Currently applied to all textures but will be separated by block/entity/etc in next release. Default value is `1.0`.
 
-**sampler** = `?`  
-TODO
+**sampler** = `<type>`  
+The type of sampler to use when resizing images. See [Texture Samplers](Texture-Samplers) for avail;able values. The default value is `bicubic`.
