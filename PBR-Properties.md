@@ -1,3 +1,5 @@
+## General
+
 **wrap** = `true` | `false`  
 Determines how texture coordinates are wrapped when applying image filters.
 
@@ -13,33 +15,10 @@ The minimum index of the numbered texture range. Requires 'range.max'
 **range.max** = `<number>`  
 The maximum index of the numbered texture range. Requires 'range.min'
 
-## Albedo
-
-**albedo.texture** = `<file>`  
-The relative filename to use for the #albedo texture.
-
-**albedo.scale.r** = `value`  
-The amount of scaling to apply to the red channel of the final albedo texture.
-
-**albedo.scale.g** = `value`  
-The amount of scaling to apply to the green channel of the final albedo texture.
-
-**albedo.scale.b** = `value`  
-The amount of scaling to apply to the blue channel of the final albedo texture.
-
-**albedo.scale.a** = `value`  
-The amount of scaling to apply to the alpha channel of the final albedo texture.
-
-## Height
-
-**height.texture** = `<file>`  
-The relative filename to use for the #height texture.
-
-**height.scale** = `value`  
-The amount of scaling to apply to the height channel of the final texture. Scaling is inverted so lower values will grow to white.
-
-**height.value** = `value [0-255]`  
-Sets a constant value for the 'height' channel.
+## Material
+- [Albedo](PBR-Properties,-Albedo)
+- [Height](PBR-Properties,-Height)
+- [Normal](PBR-Properties,-Normal)
 
 ## Normal
 
