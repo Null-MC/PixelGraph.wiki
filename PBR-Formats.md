@@ -62,4 +62,4 @@ The modern PBR standard.
   + R: `smooth2`
   + G: `metal`
   + B: `porosity-sss`
-  + A: `emissive`
+  + A: `emissive-clip`
