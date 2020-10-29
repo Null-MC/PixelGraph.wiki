@@ -7,8 +7,8 @@ Welcome to the MC-PBR-Pipeline wiki!
 
 ### Usage
  - Command Line
-    + [Import](Importing)
-    + [Publish](Publishing)
+    + [Import](Import-Command)
+    + [Publish](Publish-Command)
     + [Generate Normal](Normal-Generation)
     + [Generate Occlusion](Occlusion-Generation)
 
