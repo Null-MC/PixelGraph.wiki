@@ -6,9 +6,11 @@ Welcome to the MC-PBR-Pipeline wiki!
  - [Docker](Installation#Docker)
 
 ### Usage
- - [[Command Line]]
+ - Command Line
     + [Import](Importing)
     + [Publish](Publishing)
+    + [Generate Normal](Normal-Generation)
+    + [Generate Occlusion](Occlusion-Generation)
 
 ### Features
  - [[File Loading]]
