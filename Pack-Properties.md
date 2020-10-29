@@ -25,4 +25,4 @@ Resizes all output textures by width to the specified value, maintaining aspect-
 Resizes all output textures by width to the specified percentage, maintaining aspect-ratio for animated frames. Currently applied to all textures but will be separated by block/entity/etc in next release. Default value is `1.0`.
 
 **sampler** = `<type>`  
-The type of sampler to use when resizing images. See [Texture Samplers](Texture-Samplers) for avail;able values. The default value is `bicubic`.
+The type of sampler to use when resizing images. See [Texture Samplers](Texture-Samplers) for available values. The default value is `bicubic`.
