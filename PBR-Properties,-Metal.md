@@ -5,4 +5,4 @@ The relative filename to use for the "metal" texture.
 Sets a constant value for the "metal" channel.
 
 - **metal.scale** = `value`  
-The amount of scaling to apply to the "emissive" channel of the final texture. The default value is `1.0`.
+The amount of scaling to apply to the "metal" channel of the final texture. The default value is `1.0`.
