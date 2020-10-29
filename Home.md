@@ -14,12 +14,13 @@ Welcome to the MC-PBR-Pipeline wiki!
  - [[File Loading]]
     + [Global Structure](File-Loading#Global-Structure)
     + [Local Structure](File-Loading#Local-Structure)
- - [[PBR Formats]]
-    + [default](PBR-Formats#default)
-    + [lab-1.1](PBR-Formats#lab-11)
-    + [lab-1.3](PBR-Formats#lab-13)
  - [[Pack Properties]]
+    + [[Image Formats]]
     + [[Encoding]]
+ - [[PBR Formats]]
+    + [Default](PBR-Formats#default)
+    + [Lab 1.1](PBR-Formats#lab-11)
+    + [Lab 1.3](PBR-Formats#lab-13)
  - [[PBR Properties]]
     + [Albedo](PBR-Properties#Albedo)
     + [Height](PBR-Properties#Height)
