@@ -1,5 +1,3 @@
-## Height
-
 **height.texture** = `<file>`  
 The relative filename to use for the `#height` texture.
 
