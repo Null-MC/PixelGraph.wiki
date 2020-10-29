@@ -14,10 +14,10 @@ Welcome to the MC-PBR-Pipeline wiki!
  - [[File Loading]]
     + [Global Structure](File-Loading#Global-Structure)
     + [Local Structure](File-Loading#Local-Structure)
- - [Predefined Formats](Formats)
-    + [default](Formats#Default)
-    + [lab-1.1](Formats#Lab-1.1)
-    + [lab-1.3](Formats#Lab-1.3)
+ - [[PBR Formats]]
+    + [default](PBR Formats#Default)
+    + [lab-1.1](PBR Formats#Lab-1.1)
+    + [lab-1.3](PBR Formats#Lab-1.3)
  - [[Pack Properties]]
     + [[Encoding]]
  - [[PBR Properties]]
