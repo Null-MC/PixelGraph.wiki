@@ -1,4 +1,4 @@
-**Channels**
+## Channels
 - `albedo-r`: The red value of the albedo color.
 - `albedo-g`: The green value of the albedo color.
 - `albedo-b`: The blue value of the albedo color.
@@ -13,10 +13,11 @@
 - `rough`: The level of roughness.
 - `metal`: The level of metalness.
 - `emissive`: The level of emissive lighting.
-- `porosity`: TODO
-- `sss`: TODO
+- `emissive-clip`: Emissive for LabPbr; shifted down by `1` and clipped at `255`.
+- `porosity`: The level of porousness; The amount of absorption and discoloration caused by wetness.
+- `sss`: The level of sub-surface-scattering; The amount of scattered light absorbed by the back-surface.
 
----
+## Albedo
 
 **albedo.input.r** = `<channel>`  
 Specifies the material channel to read from the red color channel of the source #albedo texture.
@@ -45,7 +46,7 @@ Specifies the material channel to write to the blue color channel of the final #
 **output.albedo.a** = `<channel>`  
 Specifies the material channel to write to the alpha color channel of the final #albedo texture.
 
----
+## Height
 
 **height.input.r** = `<channel>`  
 Specifies the material channel to read from the red color channel of the source #height texture.
@@ -74,7 +75,7 @@ Specifies the material channel to write to the blue color channel of the final #
 **output.height.a** = `<channel>`  
 Specifies the material channel to write to the alpha color channel of the final #height texture.
 
----
+## Normal
 
 **normal.input.r** = `<channel>`  
 Specifies the material channel to read from the red color channel of the source #normal texture.
