@@ -9,8 +9,8 @@ Welcome to the MC-PBR-Pipeline wiki!
  - Command Line
     + [Import](Import-Command)
     + [Publish](Publish-Command)
-    + [Generate Normal](Normal-Generation)
-    + [Generate Occlusion](Occlusion-Generation)
+    + [Generate Normal](Generate-Normal-Command)
+    + [Generate Occlusion](Generate-Occlusion-Command)
 
 ### Features
  - [[File Loading]]
