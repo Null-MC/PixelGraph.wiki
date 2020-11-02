@@ -1,4 +1,4 @@
-MCPBRP allows you to define any custom input or output encoding for PBR materials, but a few common formats have been included to simplify usage. See the [[Encoding]] page for more details.
+MCPBRP allows you to define any custom input or output encoding for PBR materials, but a few common formats have been included to simplify usage. See the [PBR Channel Encoding](PBR-Channel-Encoding) page for more details.
 
 ## Default
 
