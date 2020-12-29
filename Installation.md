@@ -9,7 +9,7 @@ Download the latest [release](https://github.com/null511/MC-PBR-Pipeline/release
 For the CLI, download the latest [release](https://github.com/null511/MC-PBR-Pipeline/releases) of the CLI marked "linux" or "mac".
 
 For the UI, you will first need to install [WineHQ](https://wiki.winehq.org/Download) if you don't have it already.
-```
+```bash
 # For x64 hosts only, adds x86 support.
 sudo dpkg --add-architecture i386
 
