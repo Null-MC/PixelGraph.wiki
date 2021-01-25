@@ -22,8 +22,21 @@ Before any content can be added, you must first choose an encoding for storing y
 </a>
 
 ---
-To be continued...
+The final step, a few options can be specified.
+- **Create Default Profile** - When enabled, a basic [Pack Profile](Pack Profile Properties) will be created for publishing named 'default' and using Lab-1.3 format.
+- **Import Existing Content** - Allows the content of an existing Resource Pack to be imported into the current project. You can select either a local directory, or a compressed Zip archive.
+
+<a href="https://github.com/null511/PixelGraph/raw/master/media/wiki/new-project-options.png">
+<img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/new-project-options.png" alt="New Project Options" height="220" />
+</a>
+
+---
+After clicking **Create**, your project will be setup. If you chose to import an existing resource pack, you will be prompted to select the directory/archive you would like to import.
 
 # Manual / Command-Line Usage
 
-TODO
+You can also create projects without using the UI. Open the directory where you plan to manage your content and add a [Pack Input](Pack-Input-Properties) file named `input.yml`. This file defines how PixelGraph will import and modify source content, and must be configured before doing so.
+
+<a href="https://github.com/null511/PixelGraph/raw/master/media/wiki/new-project-manual.png">
+<img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/new-project-manual.png" alt="New Project Manual" height="100" />
+</a>
