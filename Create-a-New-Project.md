@@ -1,4 +1,4 @@
-Certain options must be configured before managing resource pack content; to simplify this a "New Project" wizard has been added to the user interface, which will guide you through the process. However projects can still be setup [manually](#Manual-Command-Line).
+Certain options must be configured before managing resource pack content; to simplify this a "New Project" wizard has been added to the user interface, which will guide you through the process. However projects can still be setup [manually](#manual--command-line-usage).
 
 # Using the User Interface
 Start by clicking one of the "New Project" buttons.
