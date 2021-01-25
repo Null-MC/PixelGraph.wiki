@@ -11,13 +11,8 @@
     + [Generate Occlusion](Generate-Occlusion-Command)
 
 ### Features
- - [[File Loading]]
-    + [Global Structure](File-Loading#Global-Structure)
-    + [Local Structure](File-Loading#Local-Structure)
- - [[PBR Formats]]
-    + [Default](PBR-Formats#default)
-    + [Lab 1.1](PBR-Formats#lab-11)
-    + [Lab 1.3](PBR-Formats#lab-13)
+ - [[Texture Naming]]
+ - [[Material Formats]]
  - [Pack.Properties](Pack-Properties)
     + [[Image Formats]]
     + [[PBR Channel Encoding]]
