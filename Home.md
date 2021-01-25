@@ -3,20 +3,14 @@
  - [Chocolatey](Installation#Chocolatey)
  - [Docker](Installation#Docker)
 
-### Usage
- - Command Line
-    + [Import](Import-Command)
-    + [Publish](Publish-Command)
-    + [Generate Normal](Generate-Normal-Command)
-    + [Generate Occlusion](Generate-Occlusion-Command)
-
 ### Features
  - [[Texture Naming]]
  - [[Material Formats]]
- - [Pack.Properties](Pack-Properties)
+ - [[Generating Normal Maps]]
+ - [[Pack Properties]]
     + [[Image Formats]]
     + [[PBR Channel Encoding]]
- - [PBR.Properties](PBR-Properties)
+ - [[Material Properties]]
     + [Albedo](PBR-Properties#Albedo)
     + [Height](PBR-Properties#Height)
     + [Normal](PBR-Properties#Normal)
@@ -28,3 +22,10 @@
     + [Emissive](PBR-Properties#Emissive)
     + [Porosity](PBR-Properties#Porosity)
     + [SSS](PBR-Properties#SSS)
+
+### Usage
+ - Command Line
+    + [Import](Import-Command)
+    + [Publish](Publish-Command)
+    + [Generate Normal](Generate-Normal-Command)
+    + [Generate Occlusion](Generate-Occlusion-Command)
