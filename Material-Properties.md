@@ -21,14 +21,17 @@ The minimum index of the numbered texture range. Requires 'range.max' to also be
 The maximum index of the numbered texture range. Requires 'range.min' to also be set.
 
 ## Material
+- [Alpha](Material-Properties,-Alpha)
 - [Albedo](Material-Properties,-Albedo)
+- [Diffuse](Material-Properties,-Diffuse)
 - [Height](Material-Properties,-Height)
-- [Normal](Material-Properties,-Normal)
 - [Ambient Occlusion](Material-Properties,-Ambient-Occlusion)
+- [Normal](Material-Properties,-Normal)
 - [Specular](Material-Properties,-Specular)
 - [Smooth](Material-Properties,-Smooth)
 - [Rough](Material-Properties,-Rough)
 - [Metal](Material-Properties,-Metal)
+- [F0](Material-Properties,-F0)
 - [Porosity](Material-Properties,-Porosity)
 - [Sub-Surface-Scattering](Material-Properties,-Sub-Surface-Scattering)
 - [Emissive](Material-Properties,-Emissive)
