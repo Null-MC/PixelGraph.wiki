@@ -11,17 +11,17 @@
     + [[Image Formats]]
     + [[PBR Channel Encoding]]
  - [[Material Properties]]
-    + [Albedo](PBR-Properties#Albedo)
-    + [Height](PBR-Properties#Height)
-    + [Normal](PBR-Properties#Normal)
-    + [Specular](PBR-Properties#Specular)
-    + [Smooth](PBR-Properties#Smooth)
-    + [Rough](PBR-Properties#Rough)
-    + [Metal](PBR-Properties#Metal)
-    + [Occlusion](PBR-Properties#Occlusion)
-    + [Emissive](PBR-Properties#Emissive)
-    + [Porosity](PBR-Properties#Porosity)
-    + [SSS](PBR-Properties#SSS)
+    + [Albedo](Material-Properties#Albedo)
+    + [Height](Material-Properties#Height)
+    + [Normal](Material-Properties#Normal)
+    + [Specular](Material-Properties#Specular)
+    + [Smooth](Material-Properties#Smooth)
+    + [Rough](Material-Properties#Rough)
+    + [Metal](Material-Properties#Metal)
+    + [Occlusion](Material-Properties#Occlusion)
+    + [Emissive](Material-Properties#Emissive)
+    + [Porosity](Material-Properties#Porosity)
+    + [SSS](Material-Properties#SSS)
 
 ### Usage
  - Command Line
