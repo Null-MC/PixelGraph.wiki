@@ -1,8 +1,11 @@
 ## General
 
-PBR property files are used to describe one or more published textures, and are applied _after_ the Pack properties. For numbered-range textures (ie: Optifine CTM), a single PBR properties file can be defined using the `range.min` and `range.max` values.
+Material property files define the material properties and textures. ~~For numbered-range textures (ie: Optifine CTM), a single PBR properties file can be defined using the `range.min` and `range.max` values.~~
 
-**wrap** = `true` | `false`  
+**wrap-x** = `true` | `false`  
+Determines how texture coordinates are wrapped when applying image filters. The default value is `true`.
+
+**wrap-y** = `true` | `false`  
 Determines how texture coordinates are wrapped when applying image filters. The default value is `true`.
 
 **input.format** = `<type>`  
