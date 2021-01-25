@@ -3,10 +3,15 @@
  - [Chocolatey](Installation#Chocolatey)
  - [Docker](Installation#Docker)
 
-### Features
+### How To
+ - [[Create a New Project]]
+ - [[Import an Existing Resource Pack]]
+ - [[Generating Normal Maps]]
+ - [[Generating Occlusion Maps]]
+
+### Documentation
  - [[Texture Naming]]
  - [[Material Formats]]
- - [[Generating Normal Maps]]
  - [[Pack Properties]]
     + [[Image Formats]]
     + [[PBR Channel Encoding]]
