@@ -9,7 +9,7 @@ Determines how texture coordinates are wrapped when applying image filters. The 
 Determines how texture coordinates are wrapped when applying image filters. The default value is `true`.
 
 **input.format** = `<type>`  
-Specifies the encoding format to use for reading source textures. See [[PBR-Formats]] for more information.
+Specifies the encoding format to use for reading source textures. See [[Material Formats]] for more information.
 
 **resize.enabled** = `true` | `false`  
 Specifies whether the current texture can be automatically resized on publish. The default value is `true`.
