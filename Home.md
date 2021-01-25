@@ -5,14 +5,20 @@
 
 ### How To
  - [[Create a New Project]]
+ - [[Define Content Formatting]]
  - [[Import an Existing Resource Pack]]
  - [[Generating Normal Maps]]
  - [[Generating Occlusion Maps]]
+ - [[Manage Publish Profiles]]
+ - [[Publish a Resource Pack]]
 
 ### Documentation
  - [[Texture Naming]]
  - [[Material Formats]]
- - [[Pack Properties]]
+ - [[Pack Input Properties]]
+    + [[Image Formats]]
+    + [[PBR Channel Encoding]]
+ - [[Pack Profile Properties]]
     + [[Image Formats]]
     + [[PBR Channel Encoding]]
  - [[Material Properties]]
@@ -30,10 +36,3 @@
     + [Porosity](Material-Properties,-Porosity)
     + [SSS](Material-Properties,-SSS)
     + [Emissive](Material-Properties,-Emissive)
-
-### Usage
- - Command Line
-    + [Import](Import-Command)
-    + [Publish](Publish-Command)
-    + [Generate Normal](Generate-Normal-Command)
-    + [Generate Occlusion](Generate-Occlusion-Command)
