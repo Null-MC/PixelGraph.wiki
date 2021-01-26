@@ -6,6 +6,7 @@ The following properties are applied _during publishing_. For information on bak
 <img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/normal-properties.png" alt="Normal Properties" height="320" />
 </a>
 
+#### Properties
 - `texture` - Allows the file used for the normal texture to be manually specified.
 - `noise` - Allows randomly generated noise to be applied. Value is the maximum offset angle in degrees.
 - `Curve-X` - Applies a horizontal curve to the normal angles. Value is the range of the angle in degrees.
@@ -13,7 +14,7 @@ The following properties are applied _during publishing_. For information on bak
 
 # Manual / Command-Line Usage
 
-The following values can be manually specified in the material `pbr.yml` file. For more details on `input`, see [[?]].
+The following values can be manually specified in the material `pbr.yml` file. For more details on `input`, see [Material Input Properties](Material-Properties,-Input).
 
 ```yml
 normal:
