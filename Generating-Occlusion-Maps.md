@@ -1,4 +1,4 @@
-Support for generating ambient-occlusion maps is built-in to PixelGraph. They can be manually "pre-baked" into the project, or automatically generated during publishing.
+Support for generating ambient-occlusion maps is built-in to PixelGraph. They can be manually "pre-baked" into the project, or automatically generated during publishing. Since generating occlusion maps is often very slow, it is recommended that you pre-bake all your occlusion texture rather than allow the to be generated during publishing.
 
 # Using the User Interface
 
@@ -7,31 +7,28 @@ Support for generating ambient-occlusion maps is built-in to PixelGraph. They ca
 </a>
 
 #### Properties
-- **Texture** - Allows the file name of the occlusion texture to be manually set.
-- **Value** - Sets a constant value for the occlusion channel when defined.
-- **Scale** - Multiplies values of the occlusion channel by the defined value.
-
-#### Filters
-- `sobel3` - This is the most commonly used filter for generating normal maps, and uses a simple Sobel3x3 filter.
-
-- `sobel-high` - A variant of the Sobel3x3 filter using high-pass filtering on the kernel to produce "single-pixel" normals. This will limit normals to only being generated for "lower" pixels.
-
-- `sobel-low` - A variant of the Sobel3x3 filter using low-pass filtering on the kernel to produce "single-pixel" normals. This will limit normals to only being generated for "higher" pixels.
-
-- `variance` - An experimental filter using a combination of down-sampling and variance-mapping to better capture both high and low frequency curves.
+- **Quality** - Controls the quality (ray-count) of the generated occlusion texture.
+  + For fast, low-quality occlusion use a value around `0.04`.
+  + For high-quality occlusion, use values between `0.1` and `0.2`.
+  + Avoid using higher values as it will likely take a _very long time_ to complete.
+- **Step-Count** - Defines the maximum distance each ray will travel.
+- **Z-Bias** - Increases the height of the ray origin by the specified value.
+- **Z-Scale** - Defines the vertical scale of the height texture.
 
 # Manual / Command-Line Usage
 The following properties can be manually specified in the [[Material Properties]] file.
 
 ```yml
-normal:
-  filter: sobel3
-  strength: 1.0
+occlusion:
+  quality: 0.08
+  steps: 16
+  z-bias: 0.1
+  z-scale: 20
 ```
 
-To pre-bake the normal map, you can run the following command.
+To pre-bake the occlusion map, you can run the following command.
 ```
-pixelgraph generate normal <options>
+pixelgraph generate occlusion <options>
 ```
 
 TODO
