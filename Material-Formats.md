@@ -4,4 +4,5 @@ PixelGraph allows you to define _any_ custom input or output encoding for materi
 - `Lab-1.2` - For support only.
 - `Lab-1.1` - For support only.
 - `legacy` - Also known as "OldPbr", most notably still in-use by SEUS shaders.
+- `specular` - Also known as "grayscale specular", is a legacy specular format preceding PBR.
 - `diffuse` - Non-PBR support for standard diffuse-only resource packs.
