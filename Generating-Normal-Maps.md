@@ -1,5 +1,15 @@
 Support for generating normal-maps is built-in to PixelGraph. They can be manually "baked" into the project, or automatically generated during publishing as-needed.
 
+# Using the User Interface
+
+<a href="https://github.com/null511/PixelGraph/raw/master/media/wiki/generate-normal-map.png">
+<img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/generate-normal-map.png" alt="generate normals UI" height="320" />
+</a>
+
+#### Properties
+- **Filter** - One of the above normal-map filters. Default value is `Sobel3`.
+- **Strength** - The strength of the generated normals. Default value is `1.0`.
+
 #### Filters
 - `sobel3` - This is the most commonly used filter for generating normal maps, and uses a simple Sobel3x3 filter.
 
@@ -9,18 +19,16 @@ Support for generating normal-maps is built-in to PixelGraph. They can be manual
 
 - `variance` - An experimental filter using a combination of down-sampling and variance-mapping to better capture both high and low frequency curves.
 
-# Using the User Interface
+# Manual / Command-Line Usage
+The following properties can be manually specified in the [[Material Properties]] file.
 
-<a href="https://github.com/null511/PixelGraph/raw/master/media/wiki/generate-normal-map.png">
-<img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/generate-normal-map.png" alt="generate normals UI" height="320" />
-</a>
+```yml
+normal:
+  filter: sobel3
+  strength: 1.0
+```
 
-
-- **Filter** - One of the above normal-map filters. Default value is `Sobel3`.
-- **Strength** - The strength of the generated normals. Default value is `1.0`.
-
-# Manual / Command-Line
-
+To pre-bake the normal map, you can run the following command.
 ```
 pixelgraph generate normal <options>
 ```
