@@ -1,8 +1,12 @@
-PixelGraph materials allow you to use a single material to generate multiple published textures. This can be most useful for double-tall blocks like doors and tall-plants. It is also a great way to automatically split CTM textures!
+PixelGraph materials allow you to use a single material to generate multiple published textures. This can be most useful for double-tall blocks like doors and tall-plants; specifically when generating normal/occlusion maps which require the full image. It is also a great way to automatically split CTM textures!
 
 # Using the User Interface
 
-This feature is not currently supported by the UI - see the following section for manual usage.
+<a href="https://github.com/null511/PixelGraph/raw/master/media/wiki/multi-part-materials.png">
+<img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/multi-part-materials.png" alt="New Project Button" height="220" />
+</a>
+
+Modifying material parts is not currently supported by the UI - see the following section for manual usage.
 
 # Manual / Command-Line Usage
 
