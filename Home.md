@@ -5,10 +5,10 @@
 
 ### How To
  - [[Create a New Project]]
- - [[Define Content Formatting]]
  - [[Import an Existing Resource Pack]]
  - [[Generating Normal Maps]]
  - [[Generating Occlusion Maps]]
+ - [[Using Multi-Part Images]]
  - [[Manage Publish Profiles]]
  - [[Publish a Resource Pack]]
 
