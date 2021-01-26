@@ -7,8 +7,9 @@ The following properties are applied _during publishing_. For information on bak
 </a>
 
 #### Properties
-- `texture` - Allows the file used for the normal texture to be manually specified.
-
+- **Texture** - Allows the file used for the occlusion texture to be manually specified.
+- **Value** - Sets a constant value for the occlusion channel when defined.
+- **Scale** - Multiplies values of the occlusion channel by the defined value.
 
 # Manual / Command-Line Usage
 
@@ -21,6 +22,7 @@ normal:
   value-x: 0.0
   value-y: 0.0
   value-z: 1.0
+  scale: 1.0
   noise: 0.0
   curve-x: 0.0
   curve-y: 0.0
