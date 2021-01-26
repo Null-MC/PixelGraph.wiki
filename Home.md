@@ -6,6 +6,7 @@
 ### How To
  - [[Create a New Project]]
  - [[Import an Existing Resource Pack]]
+ - [[Creating-Materials-and-Adding-Textures]]
  - [[Generating Normal Maps]]
  - [[Generating Occlusion Maps]]
  - [[Using Multi-Part Images]]
