@@ -31,7 +31,9 @@ The final step, a few options can be specified.
 </a>
 
 ---
-After clicking **Create**, your project will be setup. If you chose to import an existing resource pack, you will be prompted to select the directory/archive you would like to import.
+After clicking **Create**, your project will be setup.
+
+If you chose to import an existing resource pack, you will be prompted to select the directory/archive you would like to import. See [[Import-an-Existing-Resource-Pack]] for more information.
 
 # Manual / Command-Line Usage
 
