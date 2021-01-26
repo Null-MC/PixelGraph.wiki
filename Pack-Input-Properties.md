@@ -6,6 +6,7 @@ For PixelGraph to properly mix channel data during publishing, it must know _how
 <img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/input-properties.png" alt="Input Properties" height="380" />
 </a>
 
+- `Format` - Allows a pre-defined texture encoding to be chosen.
 - `Texture` - The type of texture storing the channel data.
 - `Color` - The color channel of the texture where data is stored.
 - `Value-Min` - The minimum value of the _encoding_ channel.
