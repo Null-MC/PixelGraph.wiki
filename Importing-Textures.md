@@ -1,5 +1,16 @@
+# Using the User Interface
+
+No features currently exist in the UI for importing textures. Instead see the section below for manually adding files.
+
+# Manual / Command-Line Usage
+
+TODO
+
+
+
+
 ```
-MCPBRP import [options]
+pixelgraph import texture [options]
 ```
 
 Copies the specified source texture with option to convert the encoding and format.
