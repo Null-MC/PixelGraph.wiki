@@ -1,17 +1,28 @@
-- **normal.texture** = `<file>`  
-The relative filename to use for the #normal texture.
+The following properties are applied _during publishing_. For information on baking normal maps, see [[Generating Normal Maps]].
 
-- **normal.value.x** = `value [0-255]`  
-Sets a constant value for the 'normal-X' channel.
+# Using the User Interface
 
-- **normal.value.y** = `value [0-255]`  
-Sets a constant value for the 'normal-Y' channel.
+<a href="https://github.com/null511/PixelGraph/raw/master/media/wiki/normal-properties.png">
+<img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/normal-properties.png" alt="Normal Properties" height="320" />
+</a>
 
-- **normal.value.z** = `value [0-255]`  
-Sets a constant value for the 'normal-Z' channel.
+- `texture` - Allows the file used for the normal texture to be manually specified.
+- `noise` - Allows randomly generated noise to be applied. Value is the maximum offset angle in degrees.
+- `Curve-X` - Applies a horizontal curve to the normal angles. Value is the range of the angle in degrees.
+- `Curve-Y` - Applies a vertical curve to the normal angles. Value is the range of the angle in degrees.
 
-- **normal.strength** = `value`  
-Used by the Normal Generator to set the strength of the resulting angles. Default value is `1.0`.
+# Manual / Command-Line Usage
 
-- **normal.noise** = `value [0.0 - 1.0]`  
-Used by the Normal Generator to add random noise to the resulting angles; useful for very rough surfaces. Default value is `0`, which does nothing.
+The following values can be manually specified in the material `pbr.yml` file. For more details on `input`, see [[?]].
+
+```yml
+normal:
+  input: {}
+  texture: <filename>
+  value-x: 0.0
+  value-y: 0.0
+  value-z: 1.0
+  noise: 0.0
+  curve-x: 0.0
+  curve-y: 0.0
+```
