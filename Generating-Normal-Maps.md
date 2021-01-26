@@ -1,9 +1,9 @@
-Support for generating normal-maps is built-in to PixelGraph. They can be manually "baked" into the project, or automatically generated during publishing as-needed.
+Support for generating normal-maps is built-in to PixelGraph. They can be manually "pre-baked" into the project, or automatically generated during publishing.
 
 # Using the User Interface
 
-<a href="https://github.com/null511/PixelGraph/raw/master/media/wiki/generate-normal-map.png">
-<img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/generate-normal-map.png" alt="generate normals UI" height="320" />
+<a href="https://github.com/null511/PixelGraph/raw/master/media/wiki/normal-properties.png">
+<img src="https://github.com/null511/PixelGraph/raw/master/media/wiki/normal-properties.png" alt="Normal Properties" height="320" />
 </a>
 
 #### Properties
