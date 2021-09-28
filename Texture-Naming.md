@@ -2,7 +2,7 @@ Two methods for supported for storing material textures in your project, _Global
 
 ## Local Structure
 
-Each material is stored in a separate folder named after the item. This folder contains all of the named textures used by the material, and a `pbr.yml` file defining the material.
+Each material is stored in a separate folder named after the item. This folder contains all of the named textures used by the material, and a `mat.yml` file defining the material.
 
 ```
 ~/lantern/mat.yml    (material definition)
