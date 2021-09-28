@@ -5,10 +5,9 @@ Two methods for supported for storing material textures in your project, _Global
 Each material is stored in a separate folder named after the item. This folder contains all of the named textures used by the material, and a `pbr.yml` file defining the material.
 
 ```
-~/lantern/mat.yml    (material)
-~/lantern/alpha.png
-~/lantern/albedo.png
-~/lantern/diffuse.png
+~/lantern/mat.yml    (material definition)
+~/lantern/opacity.png
+~/lantern/color.png
 ~/lantern/height.png
 ~/lantern/occlusion.png
 ~/lantern/normal.png
@@ -28,9 +27,8 @@ Stores material textures together instead of using separate folders. This can be
 
 ```
 ~/lantern.mat.yml    (material)
-~/lantern_a.png      (alpha)
-~/lantern.png        (albedo)
-~/lantern_d.png      (diffuse)
+~/lantern_a.png      (alpha/opacity)
+~/lantern.png        (color)
 ~/lantern_h.png      (height)
 ~/lantern_ao.png     (occlusion)
 ~/lantern_n.png      (normal)
