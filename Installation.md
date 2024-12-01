@@ -3,10 +3,10 @@ Two types of releases are available:
 - **UI**: A visual user-interface for live-previewing changes and generally simplifying usage. This is for windows only, but can be run on linux/mac using WineHQ.
 
 ## Windows users
-Download the latest [release](https://github.com/null511/MC-PBR-Pipeline/releases) of the CLI or UI marked "windows".
+Download the latest [release](https://github.com/Null-MC/PixelGraph/releases) of the CLI or UI marked "windows".
 
 ## Linux & Mac
-For the CLI, download the latest [release](https://github.com/null511/MC-PBR-Pipeline/releases) of the CLI marked "linux" or "mac".
+For the CLI, download the latest [release](https://github.com/Null-MC/PixelGraph/releases) of the CLI marked "linux" or "mac".
 
 For the UI, you will first need to install [WineHQ](https://wiki.winehq.org/Download) if you don't have it already.
 ```bash
